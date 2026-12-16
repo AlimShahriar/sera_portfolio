@@ -1,39 +1,41 @@
-# Software Engineering Academy
+# Academic Workflow
 
-Portable Markdown backup of the Notion Software Engineering Academy. Notion remains the live task tracker; this branch provides remote access, offline download and Git history.
+A structured workspace for university coursework, exam preparation, source-backed notes, practice questions, and long-term technical learning.
 
-## Start here
+## Workspace structure
+
+- `DAYS/`, `INFO/`, `PLANS/`, and `PROGRESS/`: Software Engineering Academy curriculum and its offline Markdown backup.
+- `subjects/`: subject-by-subject academic material. Each subject gets its own branch and structured notes.
+- `resources/`: original lecture PDFs, syllabus documents, textbooks, slides, and previous questions. Original source files must remain unchanged.
+
+## Subject workflow
+
+1. Audit the official syllabus and inventory the available resources.
+2. Map every syllabus topic to the source files and page numbers that support it.
+3. Generate notes one chapter at a time.
+4. Review technical accuracy, calculations, diagrams, and citations.
+5. Publish approved Markdown notes and practice material to the subject branch.
+6. Organize the approved material in Notion and retain an offline copy in Git.
+
+AI-generated work is a draft until checked against the supplied sources. Never label guessed topics or generated questions as official syllabus content.
+
+## Current subject
+
+**CSE-3523 — Microprocessors, Microcontrollers and Embedded Systems**
+
+- Existing resources: [5th semester resource repository, micro branch](https://github.com/AlimShahriar/5th-semister-resource/tree/micro)
+- Notion preparation page: [Microprocessor exam preparation](https://app.notion.com/p/437c8736a2e281b2b8bcc627c19bc537)
+- Status: source audit pending; process one subject at a time.
+
+## Software Engineering Academy
+
 - [Master roadmap](MASTER-ROADMAP.md)
-- [Information and resources](INFO/academy-information.md)
+- [Academy information and resources](INFO/academy-information.md)
 - [Plans and long-term roadmaps](PLANS/roadmaps-and-plans.md)
-
-## 21-day intensive
-- [day 01 foundations](DAYS/day-01-foundations.md)
-- [day 02 javascript](DAYS/day-02-javascript.md)
-- [day 03 typescript](DAYS/day-03-typescript.md)
-- [day 04 html css](DAYS/day-04-html-css.md)
-- [day 05 react](DAYS/day-05-react.md)
-- [day 06 frontend integration](DAYS/day-06-frontend-integration.md)
-- [day 07 node express rest](DAYS/day-07-node-express-rest.md)
-- [day 08 sql postgresql](DAYS/day-08-sql-postgresql.md)
-- [day 09 prisma backend architecture](DAYS/day-09-prisma-backend-architecture.md)
-- [day 10 authentication authorization](DAYS/day-10-authentication-authorization.md)
-- [day 11 testing debugging](DAYS/day-11-testing-debugging.md)
-- [day 12 web security](DAYS/day-12-web-security.md)
-- [day 13 linux docker cicd](DAYS/day-13-linux-docker-cicd.md)
-- [day 14 system design ai](DAYS/day-14-system-design-ai.md)
-- [day 15 versor audit](DAYS/day-15-versor-audit.md)
-- [day 16 versor feature](DAYS/day-16-versor-feature.md)
-- [day 17 aeromed workflow](DAYS/day-17-aeromed-workflow.md)
-- [day 18 aeromed security](DAYS/day-18-aeromed-security.md)
-- [day 19 info tracker](DAYS/day-19-info-tracker.md)
-- [day 20 quality review](DAYS/day-20-quality-review.md)
-- [day 21 release review](DAYS/day-21-release-review.md)
-
-## Current progress
-Day 01, Task 1 — Understand SDLC. Status: Not started.
+- [21-day curriculum](DAYS/day-01-foundations.md)
 
 ## Notion home
-https://app.notion.com/p/438c8736a2e281acb433d4bbd699da1d
 
-This is a snapshot export. Notion changes do not automatically sync here.
+[Software Engineering Academy — 21-Day Intensive](https://app.notion.com/p/438c8736a2e281acb433d4bbd699da1d)
+
+Notion and GitHub do not automatically synchronize. Changes must be published deliberately and reviewed.
